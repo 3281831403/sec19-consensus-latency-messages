@@ -1,0 +1,8 @@
+[project]
+name = "sec19-consensus-latency-messages"
+version = "0.1.0"
+description = "Multi-objective task: consensus batching against serialized plan size"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
